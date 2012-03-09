@@ -1,6 +1,7 @@
 Welcome to the EMC Testbench wiki!
 
 [[Specifications]]
+
 [[Design]]
 
 {| class="wikitable" style="text-align: center; color: green;"
