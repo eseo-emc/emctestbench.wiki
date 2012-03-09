@@ -1,0 +1,17 @@
+Welcome to the EMC Testbench wiki!
+
+[[Specifications]]
+
+{| class="wikitable" style="text-align: center; color: green;"
+!|Date
+!|Milestone
+!|Accomplished
+|-
+|15 April 2012
+|Established calibrated NF emission scan (that is: perform calibration with known standard, enter coordinates, list of frequencies and get cartography/XML output) and DPI (that is: voltage/mask criterion, hard-coded Ptrans calculation and get CSV output)
+|
+|-
+|
+|JTAG and SPI immunity criteria
+|
+|}
