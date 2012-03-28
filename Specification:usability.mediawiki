@@ -1,0 +1,33 @@
+This chapter specifies the general behaviour of the software with regard to user-friendliness. These specifications are generic: independent of a particular experiment or instrument.
+
+== Interactivity ==
+The software should display measured data as soon as it becomes available. For example, during a DPI experiment, the rightmost point in the graph should rise with the current test power, and the graph should grow ‘live’ with the frequency sweep. For another example, a time-domain spatial scan produces a looping video that extends in space as measurement data is acquired.
+
+The user should be able to select, zoom and compare these live-growing data with other measurement data while the test is running. For example, while doing a four-frequency 2D emission scan, the user should be able to select just one frequency, zoom on a particular region and load earlier scan data to compare. Meanwhile, incoming measurement data should be added to the graph, without disturbing the selection, zoom or comparison.
+
+In an instrument view, measured quantities should always be displayed live, whether a test is performed or not.
+
+== Resumability/Recoverability ==
+At any given time, it must be possible to stop a running experiment. When stopping an experiment, the equipment should become interactive as before the experiment (e.g. local control, running waveforms, autotriggering voltmeters, autotriggering wattmeters, uncoupled axes of an 3-axis positioner) and the generator equipment must become safe (e.g. RF outputs off, amplifiers off), but it should retain its settings as far as possible (e.g. frequency, power, modulation).
+
+It should be possible to resume a stopped experiment.
+
+After a power failure, it may be possible to recover the experiment data gathered thus far and to resume the experiment. After a power failure, the experiment data must not be corrupted.
+
+== Latency ==
+The software should be responsive, that is: any user input (e.g. keyboard entry, mouse click), should have its eventual effect in 5 seconds. If that is not possible, the user should be notified about the software’s activity, at least by an hourglass cursor but optionally by an explanation in a status bar.
+
+The experiment’s must not be severely impeded by the software, that is: the total duration of an experiment shall not exceed the raw instrument stimulation and measurement time by more than 10%.
+
+== Input Devices ==
+The software must be controllable by mouse and keyboard, and should be controllable by keyboard only. The software may support jog wheels and function keys, typically present on instrument PCs.
+
+== Safety ==
+The software shall respect human safety. For example: radiated power levels should be limited and this shall be tested rigorously and repeatedly. For another example: if there is an interlock that protects the user when a Faraday cage is open, the software should not significantly impede the reaction of amplifiers.
+
+The software shall respect equipment safety. It should be easy to enter CW and DC limits of individual set-up components (for example: the directional bridge has a maximum forward power of +20 dBm and maximum DC bias at the output of +10 V) and the topology that interconnects the components. Any equipment safety function of the software shall be tested rigorously and repeatedly.
+
+The software may respect DUT safety. It may be easy to enter alarm conditions (e.g. maximum supply current, on-chip sensor reading maximum voltage) that should stop the test.
+
+== Sanity checks ==
+The software should implement sanity checks. That is, with the knowledge it has about the set-up topogy, it should continuously verify that the measurement data is reasonably coherent. For example, the software knows that the incident power measured by the wattmeter (corrected for cable loss and coupling factor) should equal the output power of the RF generator plus the nominal amplifier gain. If there is a big difference, there is probably an unconnected cable somewhere and the user should be notified. For another example, the measured reflected power should not significantly exceed the incident power. If S-parameters of the DUT are available, the expected reflected power could even be calculated, for example. Different sanity checks may have different severity levels (error-stop measurement, warning-warn user, info-log, for example). The sanity checks may be visualised in a set-up topology.
