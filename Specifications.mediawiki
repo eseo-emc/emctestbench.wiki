@@ -158,31 +158,21 @@ Control the high-speed oscilloscope and acquire data, display in slow-motion.
 
 === Immunity ===
 NFSI/E, DPI, combination with S-parameters?
-
 Calibrate and acquire data from on-chip probes (subsampled or stochastic).
-
 Generate ICIM-CI files (S-parameters + pass/fail Ptrans tables).
-
 Measure X-parameter magnitude.
 
 === Control ===
 Control the low frequency oscilloscope and perform limit tests (mask)
-
 Control the digital multimeter and acquire data.
-
 Switch on/off power amplifiers (with reliability).
-
 Control the power meter load calibration tables and acquire data.
 
 === Criteria ===
 Read, erase and write SPI memories.
-
 On- or offline mask tests.
-
 Phase response measurement.
-
 Send JTAG commands (sample, intest).
-
 
 == Usability ==
 This chapter specifies the general behaviour of the software with regard to user-friendliness. These specifications are generic: independent of a particular experiment or instrument.
@@ -200,8 +190,8 @@ At any given time, it must be possible to stop a running experiment. When stoppi
 It should be possible to resume a stopped experiment.
 
 After a power failure, it may be possible to recover the experiment data gathered thus far and to resume the experiment. After a power failure, the experiment data must not be corrupted.
-Latency
 
+=== Latency ===
 The software should be responsive, that is: any user input (e.g. keyboard entry, mouse click), should have its eventual effect in 5 seconds. If that is not possible, the user should be notified about the software’s activity, at least by an hourglass cursor but optionally by an explanation in a status bar.
 
 The experiment’s must not be severely impeded by the software, that is: the total duration of an experiment shall not exceed the raw instrument stimulation and measurement time by more than 10%.
@@ -219,8 +209,7 @@ The software may respect DUT safety. It may be easy to enter alarm conditions (e
 === Sanity checks ===
 The software should implement sanity checks. That is, with the knowledge it has about the set-up topogy, it should continuously verify that the measurement data is reasonably coherent. For example, the software knows that the incident power measured by the wattmeter (corrected for cable loss and coupling factor) should equal the output power of the RF generator plus the nominal amplifier gain. If there is a big difference, there is probably an unconnected cable somewhere and the user should be notified. For another example, the measured reflected power should not significantly exceed the incident power. If S-parameters of the DUT are available, the expected reflected power could even be calculated, for example. Different sanity checks may have different severity levels (error-stop measurement, warning-warn user, info-log, for example). The sanity checks may be visualised in a set-up topology.
 
-
-== Maintainability ==
+== Maintainability ==
 In the specifications below, researchers are supposed to have a basic knowledge of programming in several languages and have a MSc level of reasoning. If not specified otherwise, they are supposed to know the language used by the software.
 
 It shall be easy to add a new experiment for any researcher, even if he does not know the programming language and the object model entirely. For instance, if the researcher has only followed a 2-day training in the programming language, he should be able to modify the standard DPI test from storing pass/fail data to storing a scalar performance metric in 1 day.
@@ -233,8 +222,6 @@ It shall be possible to interface with dynamic linked libraries (DLLs/.so’s) a
 
 EMC Researchers worldwide should be able to use and to contribute to the software. Licenses shall allow at least the basic functionality of the software to be used by anyone. There should be a free integrated development environment for the software.
 
-
-
 Extendability to other measurement equipment belonging to other measurement procedures (TLP, TDT, TDR).
 
 Ease of integration of signal processing (FFT, image processing).
@@ -243,7 +230,6 @@ Ease of integration of signal processing (FFT, image processing).
 When do we need what functionality? How long will we use the current software and the new software in parallel?
 
 Good software is not made at once and takes discipline to maintain. Idea: period of intense programming to transfer current functionalities to the new software. Then enter an maintenance and gradual improvement period, in which ‘It works’ is not good enough, but when the code should also be beautiful. What measures can we take to ensure this discipline?
-
 
 == References ==
 <references />
