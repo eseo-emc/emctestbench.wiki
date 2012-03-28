@@ -1,0 +1,15 @@
+In the specifications below, researchers are supposed to have a basic knowledge of programming in several languages and have a MSc level of reasoning. If not specified otherwise, they are supposed to know the language used by the software.
+
+It shall be easy to add a new experiment for any researcher, even if he does not know the programming language and the object model entirely. For instance, if the researcher has only followed a 2-day training in the programming language, he should be able to modify the standard DPI test from storing pass/fail data to storing a scalar performance metric in 1 day.
+
+It shall be easy to add new immunity criteria for any researcher. For instance, once the code for monitoring the DUT with SPI is functioning, it should take no longer than 1 day to integrate this code as an immunity criterion.
+
+The graphical user interface (GUI) of new experiments or immunity criteria shall be easy to develop. For instance, the addition of an functioning slider to set the parameter of and experiment or immunity criterion shall take no more than 1 hour.
+
+It shall be possible to interface with dynamic linked libraries (DLLs/.so’s) and command line tools.
+
+EMC Researchers worldwide should be able to use and to contribute to the software. Licenses shall allow at least the basic functionality of the software to be used by anyone. There should be a free integrated development environment for the software.
+
+Extendability to other measurement equipment belonging to other measurement procedures (TLP, TDT, TDR).
+
+Ease of integration of signal processing (FFT, image processing).
