@@ -75,3 +75,6 @@ For a reproducibility plot, we could perform a selection with Powered=Yes, which
 * DUT number 2, PCB 2, Calibration 2
 
 The software may support documenting measurements with photos, automatically transferred from a mobile phone.
+
+== References ==
+<references />
