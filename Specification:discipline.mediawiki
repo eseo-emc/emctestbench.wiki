@@ -1,0 +1,3 @@
+When do we need what functionality? How long will we use the current software and the new software in parallel?
+
+Good software is not made at once and takes discipline to maintain. Idea: period of intense programming to transfer current functionalities to the new software. Then enter an maintenance and gradual improvement period, in which ‘It works’ is not good enough, but when the code should also be beautiful. What measures can we take to ensure this discipline?
