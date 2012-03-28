@@ -1,6 +1,11 @@
 [[Specification:Introduction|Introduction]]
+
 [[Specification:Generic|Generic]]
+
 [[Specification:Functionality|Functionality]]
+
 [[Specification:Usability|Usability]]
+
 [[Specification:Maintainability|Maintainability]]
+
 [[Specification:Discipline|Discipline]]
