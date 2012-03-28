@@ -1,31 +1,31 @@
-=== Common ===
-The software should be able to control the Newport ESP300 3-axis positioner.
-The software should be able to acquire a 2D image of the scene and may interpret laser dots for trilateration. The software may recognize a silkscreen Q/R code that identifies the PCB/DUT and that marks a 2D origin.
-The software should be able to control the Agilent N6700B four channel power supply (at least on/off, voltages, current limitations, current readout).
-The software should be able to control the Agilent L4490A RF switch platform.
-The software should be able to control the Agilent 33220/33250 arbitrary function generators (at least: on/off, waveform, voltages, frequency, duty cycle).
-The software should be able to control Agilent 8720C/... (6GHz)/... (NVNA) vector network analyzers and acquire S-parameters.
-The software should be able to control the Agilent … vector signal analyzer and acquire data.
-The software should be able to load and may be able to measure and save probe calibration files.
+== Common ==
+* The software should be able to control the Newport ESP300 3-axis positioner.
+* The software should be able to acquire a 2D image of the scene and may interpret laser dots for trilateration. The software may recognize a silkscreen Q/R code that identifies the PCB/DUT and that marks a 2D origin.
+* The software should be able to control the Agilent N6700B four channel power supply (at least on/off, voltages, current limitations, current readout).
+* The software should be able to control the Agilent L4490A RF switch platform.
+* The software should be able to control the Agilent 33220/33250 arbitrary function generators (at least: on/off, waveform, voltages, frequency, duty cycle).
+* The software should be able to control Agilent 8720C/... (6GHz)/... (NVNA) vector network analyzers and acquire S-parameters.
+* The software should be able to control the Agilent … vector signal analyzer and acquire data.
+* The software should be able to load and may be able to measure and save probe calibration files.
 
-=== Emission ===
-Control the LNA (power) and compensate for its gain.
-Control the high-speed oscilloscope and acquire data, display in slow-motion.
+== Emission ==
+* Control the LNA (power) and compensate for its gain.
+* Control the high-speed oscilloscope and acquire data, display in slow-motion.
 
 == Immunity ==
-NFSI/E, DPI, combination with S-parameters?
-Calibrate and acquire data from on-chip probes (subsampled or stochastic).
-Generate ICIM-CI files (S-parameters + pass/fail Ptrans tables).
-Measure X-parameter magnitude.
+* NFSI/E, DPI, combination with S-parameters?
+* Calibrate and acquire data from on-chip probes (subsampled or stochastic).
+* Generate ICIM-CI files (S-parameters + pass/fail Ptrans tables).
+* Measure X-parameter magnitude.
 
 == Control ==
-Control the low frequency oscilloscope and perform limit tests (mask)
-Control the digital multimeter and acquire data.
-Switch on/off power amplifiers (with reliability).
-Control the power meter load calibration tables and acquire data.
+* Control the low frequency oscilloscope and perform limit tests (mask)
+* Control the digital multimeter and acquire data.
+* Switch on/off power amplifiers (with reliability).
+* Control the power meter load calibration tables and acquire data.
 
 == Criteria ==
-Read, erase and write SPI memories.
-On- or offline mask tests.
-Phase response measurement.
-Send JTAG commands (sample, intest).
+* Read, erase and write SPI memories.
+* On- or offline mask tests.
+* Phase response measurement.
+* Send JTAG commands (sample, intest).
