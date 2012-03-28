@@ -1,1 +1,1 @@
-Design decisions go here
+EMC Testbench will run on Python 2.7.x only.
