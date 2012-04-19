@@ -2,3 +2,7 @@ EMC Testbench will run on Python 2.7.x only. The code shall respect the [http://
 
 == Concepts ==
 An ExperimentResult consists of a configured Experiment, its Result and its metadata. The metadata is a collection of typed fields, some generic (DUT, operator), some specific to an experiment or research project. An ExperimentResult may be deprived of its result and metadata contents to be saved as a ExperimentTemplate.
+
+Opening an ExperimentResult shows the configured experiment. The user can restart this experiment, which will generate a new ExperimentResult by copying the configured experiment. Only the top-level experiment in an ExperimentResult will be saved.
+
+The user can select multiple ExperimentResults, which will superimpose the results. This multiple selection can be saved as a directory. Alternatively, the user can create a filter.
