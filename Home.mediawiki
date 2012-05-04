@@ -1,13 +1,13 @@
 Welcome to the EMC Testbench wiki!
 
-=== Table of Contents ===
+== Table of Contents ==
 [[Specifications]]
 
 [[Design]]
 
 [[Git HowTo]]
 
-=== Preliminary Screenshots ===
+== Preliminary Screenshots ==
 [[/dpi.PNG|width=640px]]
 
 [[/experiments.PNG|width=640px]]
