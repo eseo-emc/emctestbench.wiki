@@ -6,7 +6,7 @@ The software shall run on the versions of Windows released in the past 3 years. 
 == File formats ==
 The software shall be able to export all experiment data in tab separated value format (.csv), should be able to export in XML (.xml) and may export in Excel format (.xls). The XML format, when used for near-field scan data, should comply with <ref>John Shepherd et al. Developing a universal exchange format for near-field scan data, pp. 177–182, EMC 2009 IEEE International Symposium on Electromagnetic Compatibility.</ref>.
 
-The software shall be able to export graphs in PNG (.png) and PDF (.pdf) format. The software may provide a black-and-white graph style that is more suited for conference papers.
+The software shall be able to export graphs in PNG (.png) and PDF (.pdf) format and may be able to export in EPS (.eps) format. The software may provide a black-and-white graph style that is more suited for conference papers.
 
 The software should be able to export measured S-parameters in Touchstone format (.snp). The software may export measured X-parameters in ADS format.
 
