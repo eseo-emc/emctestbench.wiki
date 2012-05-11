@@ -5,7 +5,7 @@ Welcome to the EMC Testbench wiki!
 
 [[Design]]
 
-[[Git HowTo]]
+[[Getting started]]
 
 == Preliminary Screenshots ==
 [[/dpi.PNG|width=640px]]
