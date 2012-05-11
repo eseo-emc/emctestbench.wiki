@@ -1,22 +1,11 @@
 This page describes how to install and configure TortoiseGit and Cntlm to bypass the ESEO proxy.
 
-== Cntlm ==
-TortoiseGit does not know how to authenticate with the NTLM proxy. Therefore we install Cntlm, which provides a local port that doesn't require authentication.
-<ol>
-<li>Download [http://sourceforge.net/projects/cntlm/files/ Cntlm]
-<li>Configure Cntlm by changing the following lines<pre>
- Username   soptland
- Domain     INTERNE
- Password   *******
- Proxy      sophos-proxy:8080
- NoProxy    localhost, 127.0.0.*, 10.*, 192.168.*
- Listen     3128</pre>
-<li>Test proxy under Firefox, for example, by entering localhost:3128 as proxy and testing that internet works (and that internet breaks when you turn of Cntlm.
-<li>Hash your password to avoid having your password in a plaintext file.
-</ol>
-
 == TortoiseGit ==
-# Download [http://code.google.com/p/tortoisegit/downloads/list TortoiseGit]
+# Download and install [http://code.google.com/p/tortoisegit/downloads/list TortoiseGit]
+# You might need to download and install <code>msysgit</code>, but you will see a helpful dialog for that anyway
+# You may need to configure a proxy:
+## Right-click where you want to check out and choose TortoiseGit > Settings 
+## Select Network, enable proxy server, enter <code>sophos-proxy</code>, <code>8080</code>, username and password and click OK
 # Right-click where you want to check out and choose Git Clone...
 # Enter this url <code>http://github.com/eseo-emc/emctestbench.git</code>
 # Often, things fail with an HTTP 403 error, just try again. You should get a UserName
