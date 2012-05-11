@@ -11,4 +11,4 @@ This page describes how to install and configure TortoiseGit and Cntlm to bypass
 # Often, things fail with an HTTP 403 error, just try again. You should get a UserName
 
 == Configure ==
-# Copy <code>src/device/configure.template.py</code> to <code>src/device/configure.template.py</code> and uncomment the last line that loads a virtual device set from <code>test.simpledpi</code>
+# Copy <code>src/device/configure.template.py</code> to <code>src/device/configure.py</code> and uncomment the last line that loads a virtual device set from <code>test.simpledpi</code>
