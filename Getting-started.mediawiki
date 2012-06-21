@@ -5,10 +5,10 @@ This page describes how to get started with developing EmcTestbench
 # You might need to download and install <code>msysgit</code>, but you will see a helpful dialog for that anyway
 # Right-click where you want to check out (<code>C:/Program Files/</code>, for instance) and choose Git Clone...
 # Enter this url <code>http://github.com/eseo-emc/emctestbench.git</code>
-# Often, things fail with an HTTP 403 error, just try again. You should get a UserName
+# Often, things fail with an HTTP 403 error, just try again. You should get a UserName dialog.
 
 == Integrated Development Environment (IDE) ==
-# Install [http://www.pythonxy.com PythonXY]
+# Install [http://www.pythonxy.com PythonXY], including all Python packages (or at least pyvisa)
 # Open Spyder
 # Choose File > New Project, and select the <code>src</code> directory of the checked out repository (<code>C:/Program Files/emctestbench/src</code>, for instance)
 
