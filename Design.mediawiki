@@ -6,3 +6,7 @@ An ExperimentResult consists of a configured Experiment, its Result and its meta
 Opening an ExperimentResult shows the configured experiment. The user can restart this experiment, which will generate a new ExperimentResult by copying the configured experiment. Only the top-level experiment in an ExperimentResult will be saved.
 
 The user can select multiple ExperimentResults, which will superimpose the results. This multiple selection can be saved as a directory. Alternatively, the user can create a filter.
+
+== Multi-dimensional, non-contiguous ResultSet ==
+Use cases:
+* Plotting of differently calculated permittivities in rectangular dielectric waveguide measurements. Issue: do not want to connect different bands by linear interpolation, but no different legend entries either... how to solve? Idea: let them differ by at least one value (for example waveguide = S, C or X), which will initially create more legend entries (S method 1, C method 1, X method 1, S method 2, C method 2, X method 2) and then _hide_ the waveguide dimension (legend now becomes method 1, method 2 and the data is plotted in the same color, but not connected).
